@@ -220,11 +220,6 @@ namespace WeekendFlights.Infrastructure.Migrations
                         .HasColumnType("integer")
                         .HasDefaultValue(0);
 
-                    b.Property<string>("BookingToken")
-                        .IsRequired()
-                        .HasMaxLength(2000)
-                        .HasColumnType("character varying(2000)");
-
                     b.Property<string>("CityCodeFrom")
                         .IsRequired()
                         .HasMaxLength(10)

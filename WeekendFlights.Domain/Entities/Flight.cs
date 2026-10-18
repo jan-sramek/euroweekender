@@ -16,11 +16,6 @@ public class Flight
     public required string KiwiId { get; set; }
 
     /// <summary>
-    /// Unique booking token for direct booking on Kiwi.com.
-    /// </summary>
-    public string BookingToken { get; set; } = null!;
-
-    /// <summary>
     /// Country of departure.
     /// </summary>
     public string CountryFrom { get; set; } = null!;

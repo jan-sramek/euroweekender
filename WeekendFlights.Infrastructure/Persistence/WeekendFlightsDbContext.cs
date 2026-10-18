@@ -162,10 +162,6 @@ public class WeekendFlightsDbContext : DbContext
             .IsRequired()
             .HasMaxLength(200);
 
-        entity.Property(f => f.BookingToken)
-            .IsRequired()
-            .HasMaxLength(2000);
-
         entity.Property(f => f.CountryFrom)
             .HasMaxLength(200);
 

@@ -11,7 +11,6 @@ internal static class KiwiFlightMapper
         return new Domain.Entities.Flight
         {
             KiwiId = data.Id,
-            BookingToken = data.BookingToken,
             CountryFrom = data.CountryFrom?.Name ?? string.Empty,
             CountryTo = data.CountryTo?.Name ?? string.Empty,
             FlyFrom = data.FlyFrom,

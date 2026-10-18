@@ -500,7 +500,6 @@ public class FlightRepository(
     {
         var changed = false;
 
-        changed |= SetIfChanged(existing.BookingToken, updated.BookingToken, v => existing.BookingToken = v);
         changed |= SetIfChanged(existing.CountryFrom, updated.CountryFrom, v => existing.CountryFrom = v);
         changed |= SetIfChanged(existing.CountryTo, updated.CountryTo, v => existing.CountryTo = v);
         changed |= SetIfChanged(existing.DeepLink, updated.DeepLink, v => existing.DeepLink = v);

@@ -9,6 +9,26 @@ UMAMI_USER="${UMAMI_USER:-admin}"
 UMAMI_PASSWORD="${UMAMI_PASSWORD:-umami}"
 WEBSITE_NAME="${WEBSITE_NAME:-euroweekender.com}"
 WEBSITE_DOMAIN="${WEBSITE_DOMAIN:-localhost}"
+SITE_DOMAIN="${SITE_DOMAIN:-euroweekender.com}"
+
+# Root .env is used by docker compose frontend builds (production).
+# frontend/.env is used by local Vite and may proxy via /umami.
+PROD_SCRIPT_URL="${PROD_SCRIPT_URL:-https://analytics.${SITE_DOMAIN}/script.js}"
+LOCAL_SCRIPT_URL="${LOCAL_SCRIPT_URL:-/umami/script.js}"
+
+set_env_var() {
+  local file="$1" key="$2" value="$3"
+  touch "$file"
+  if grep -q "^${key}=" "$file"; then
+    if sed --version >/dev/null 2>&1; then
+      sed -i "s|^${key}=.*|${key}=${value}|" "$file"
+    else
+      sed -i '' "s|^${key}=.*|${key}=${value}|" "$file"
+    fi
+  else
+    echo "${key}=${value}" >> "$file"
+  fi
+}
 
 echo "Starting Umami..."
 docker compose up -d umami-db umami
@@ -20,6 +40,11 @@ for _ in $(seq 1 60); do
   fi
   sleep 2
 done
+
+if ! curl -sf "$UMAMI_URL/api/heartbeat" >/dev/null 2>&1; then
+  echo "Umami did not become ready. Check: docker compose logs umami umami-db" >&2
+  exit 1
+fi
 
 TOKEN="$(curl -sf -X POST "$UMAMI_URL/api/auth/login" \
   -H 'Content-Type: application/json' \
@@ -50,23 +75,19 @@ fi
 ENV_FILE="$ROOT_DIR/.env"
 FRONTEND_ENV_FILE="$ROOT_DIR/frontend/.env"
 
-touch "$ENV_FILE"
-grep -q '^VITE_UMAMI_SCRIPT_URL=' "$ENV_FILE" \
-  && sed -i '' "s|^VITE_UMAMI_SCRIPT_URL=.*|VITE_UMAMI_SCRIPT_URL=/umami/script.js|" "$ENV_FILE" \
-  || echo 'VITE_UMAMI_SCRIPT_URL=/umami/script.js' >> "$ENV_FILE"
+set_env_var "$ENV_FILE" "VITE_UMAMI_SCRIPT_URL" "$PROD_SCRIPT_URL"
+set_env_var "$ENV_FILE" "VITE_UMAMI_WEBSITE_ID" "$WEBSITE_ID"
 
-grep -q '^VITE_UMAMI_WEBSITE_ID=' "$ENV_FILE" \
-  && sed -i '' "s|^VITE_UMAMI_WEBSITE_ID=.*|VITE_UMAMI_WEBSITE_ID=$WEBSITE_ID|" "$ENV_FILE" \
-  || echo "VITE_UMAMI_WEBSITE_ID=$WEBSITE_ID" >> "$ENV_FILE"
+if ! grep -q '^UMAMI_DB_PASSWORD=' "$ENV_FILE"; then
+  echo 'UMAMI_DB_PASSWORD=umami' >> "$ENV_FILE"
+fi
 
-grep -q '^UMAMI_DB_PASSWORD=' "$ENV_FILE" \
-  || echo 'UMAMI_DB_PASSWORD=umami' >> "$ENV_FILE"
-
-grep -q '^UMAMI_APP_SECRET=' "$ENV_FILE" \
-  || echo "UMAMI_APP_SECRET=$(openssl rand -hex 32)" >> "$ENV_FILE"
+if ! grep -q '^UMAMI_APP_SECRET=' "$ENV_FILE"; then
+  echo "UMAMI_APP_SECRET=$(openssl rand -hex 32)" >> "$ENV_FILE"
+fi
 
 cat > "$FRONTEND_ENV_FILE" <<EOF
-VITE_UMAMI_SCRIPT_URL=/umami/script.js
+VITE_UMAMI_SCRIPT_URL=$LOCAL_SCRIPT_URL
 VITE_UMAMI_WEBSITE_ID=$WEBSITE_ID
 EOF
 
@@ -75,9 +96,11 @@ echo "Umami is ready."
 echo "  Dashboard:  $UMAMI_URL"
 echo "  Login:      $UMAMI_USER / $UMAMI_PASSWORD  (change this in the dashboard)"
 echo "  Website ID: $WEBSITE_ID"
+echo "  Prod script: $PROD_SCRIPT_URL"
+echo "  Local script: $LOCAL_SCRIPT_URL (frontend/.env)"
 echo ""
 echo "Rebuilding frontend..."
 docker compose build frontend
 docker compose up -d frontend
 
-echo "Done. Analytics script: http://localhost:4200/umami/script.js"
+echo "Done."

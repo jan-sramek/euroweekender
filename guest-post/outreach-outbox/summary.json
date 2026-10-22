@@ -1,0 +1,249 @@
+{
+  "sent": 27,
+  "failed": 0,
+  "results": [
+    {
+      "ok": true,
+      "iata": "KRK",
+      "city": "Krakow",
+      "to": "media@krakowairport.pl",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Krakow",
+      "id": "1a0726520a74af2a",
+      "threadId": "1a0726520a74af2a"
+    },
+    {
+      "ok": true,
+      "iata": "CPH",
+      "city": "Copenhagen",
+      "to": "cphpresse@cph.dk",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Copenhagen",
+      "id": "1a072652d42619b8",
+      "threadId": "1a072652d42619b8"
+    },
+    {
+      "ok": true,
+      "iata": "BUD",
+      "city": "Budapest",
+      "to": "kommunikacio@bud.hu",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Budapest",
+      "id": "1a0726539dcf13a0",
+      "threadId": "1a0726539dcf13a0"
+    },
+    {
+      "ok": true,
+      "iata": "BCN",
+      "city": "Barcelona",
+      "to": "bcnprensa@aena.es",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Barcelona",
+      "id": "1a0726542ab0e04a",
+      "threadId": "1a0726542ab0e04a"
+    },
+    {
+      "ok": true,
+      "iata": "GVA",
+      "city": "Geneva",
+      "to": "communication@gva.ch",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Geneva",
+      "id": "1a072654ffff70cf",
+      "threadId": "1a072654ffff70cf"
+    },
+    {
+      "ok": true,
+      "iata": "PRG",
+      "city": "Prague",
+      "to": "komunikace@prg.aero",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Prague",
+      "id": "1a072655ad411b35",
+      "threadId": "1a072655ad411b35"
+    },
+    {
+      "ok": true,
+      "iata": "BRU",
+      "city": "Brussels",
+      "to": "media@brusselsairport.be",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Brussels",
+      "id": "1a0726567f85374f",
+      "threadId": "1a0726567f85374f"
+    },
+    {
+      "ok": true,
+      "iata": "MAD",
+      "city": "Madrid",
+      "to": "prensa@aena.es",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Madrid",
+      "id": "1a07265738672ee8",
+      "threadId": "1a07265738672ee8"
+    },
+    {
+      "ok": true,
+      "iata": "DUB",
+      "city": "Dublin",
+      "to": "press@daa.ie",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Dublin",
+      "id": "1a072657e89455fc",
+      "threadId": "1a072657e89455fc"
+    },
+    {
+      "ok": true,
+      "iata": "EIN",
+      "city": "Eindhoven",
+      "to": "press@eindhovenairport.nl",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Eindhoven",
+      "id": "1a072658b238400d",
+      "threadId": "1a072658b238400d"
+    },
+    {
+      "ok": true,
+      "iata": "HAM",
+      "city": "Hamburg",
+      "to": "presse@ham.airport.de",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Hamburg",
+      "id": "1a07265970e86bc2",
+      "threadId": "1a07265970e86bc2"
+    },
+    {
+      "ok": true,
+      "iata": "BTS",
+      "city": "Bratislava",
+      "to": "press@bts.aero",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Bratislava",
+      "id": "1a07265a3f4ce101",
+      "threadId": "1a07265a3f4ce101"
+    },
+    {
+      "ok": true,
+      "iata": "BFS",
+      "city": "Belfast",
+      "to": "pressoffice@bfs.aero",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Belfast",
+      "id": "1a07265ad895b9ed",
+      "threadId": "1a07265ad895b9ed"
+    },
+    {
+      "ok": true,
+      "iata": "OPO",
+      "city": "Porto",
+      "to": "contactar@ana.pt",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Porto",
+      "id": "1a07265b9f2ae67d",
+      "threadId": "1a07265b9f2ae67d"
+    },
+    {
+      "ok": true,
+      "iata": "MAN",
+      "city": "Manchester",
+      "to": "press.office@manairport.co.uk",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Manchester",
+      "id": "1a07265c5075125e",
+      "threadId": "1a07265c5075125e"
+    },
+    {
+      "ok": true,
+      "iata": "LPL",
+      "city": "Liverpool",
+      "to": "rtudor@liverpoolairport.com",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Liverpool",
+      "id": "1a07265d0c9eda6a",
+      "threadId": "1a07265d0c9eda6a"
+    },
+    {
+      "ok": true,
+      "iata": "TLL",
+      "city": "Tallinn",
+      "to": "press@tll.aero",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Tallinn",
+      "id": "1a07265dd5d35cad",
+      "threadId": "1a07265dd5d35cad"
+    },
+    {
+      "ok": true,
+      "iata": "BHX",
+      "city": "Birmingham",
+      "to": "press@birminghamairport.co.uk",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Birmingham",
+      "id": "1a07265e7a4c6350",
+      "threadId": "1a07265e7a4c6350"
+    },
+    {
+      "ok": true,
+      "iata": "LBA",
+      "city": "Leeds Bradford",
+      "to": "LBApressoffice@hatch.group",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Leeds Bradford",
+      "id": "1a07265f28259912",
+      "threadId": "1a07265f28259912"
+    },
+    {
+      "ok": true,
+      "iata": "GLA",
+      "city": "Glasgow",
+      "to": "AgsMediaCentre@agsairports.co.uk",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Glasgow",
+      "id": "1a07265fc9dd28cf",
+      "threadId": "1a07265fc9dd28cf"
+    },
+    {
+      "ok": true,
+      "iata": "NCL",
+      "city": "Newcastle",
+      "to": "Alice.andreasen@newcastleinternational.co.uk",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Newcastle",
+      "id": "1a072660b60718bd",
+      "threadId": "1a072660b60718bd"
+    },
+    {
+      "ok": true,
+      "iata": "LIS",
+      "city": "Lisbon",
+      "to": "contactar@ana.pt",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Lisbon",
+      "id": "1a072661509c8f1b",
+      "threadId": "1a072661509c8f1b"
+    },
+    {
+      "ok": true,
+      "iata": "ZRH",
+      "city": "Zurich",
+      "to": "medien@zurich-airport.com",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Zurich",
+      "id": "1a072662188faa9a",
+      "threadId": "1a072662188faa9a"
+    },
+    {
+      "ok": true,
+      "iata": "VIE",
+      "city": "Vienna",
+      "to": "kommunikation@viennaairport.com",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Vienna",
+      "id": "1a072662c57b7a53",
+      "threadId": "1a072662c57b7a53"
+    },
+    {
+      "ok": true,
+      "iata": "FRA",
+      "city": "Frankfurt",
+      "to": "presse@fraport.de",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Frankfurt",
+      "id": "1a072663917c7ebe",
+      "threadId": "1a072663917c7ebe"
+    },
+    {
+      "ok": true,
+      "iata": "RIX",
+      "city": "Riga",
+      "to": "pr@riga-airport.com",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Riga",
+      "id": "1a0726645c8941ea",
+      "threadId": "1a0726645c8941ea"
+    },
+    {
+      "ok": true,
+      "iata": "EDI",
+      "city": "Edinburgh",
+      "to": "communications@edinburghairport.com",
+      "subject": "quick idea for your travel blog - cheap weekend flights from Edinburgh",
+      "id": "1a0726650b3c2550",
+      "threadId": "1a0726650b3c2550"
+    }
+  ]
+}

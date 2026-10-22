@@ -1,0 +1,97 @@
+{
+  "sent": 15,
+  "failed": 0,
+  "note": "Daily cap batch; remaining in outreach-queue-remaining.txt",
+  "results": [
+    {
+      "ok": true,
+      "to": "letsfullyexplore@gmail.com",
+      "subject": "Guest article offer - cheap European weekend flights",
+      "gmailId": "1a072e039be9b2c8"
+    },
+    {
+      "ok": true,
+      "to": "info@readytotravelling.com",
+      "subject": "Collaboration idea for your travel readers",
+      "gmailId": "1a072e4a38f9458b"
+    },
+    {
+      "ok": true,
+      "to": "contact@moroccotourspost.com",
+      "subject": "Resource / link partnership - European weekend fares",
+      "gmailId": "1a072e96a4e52da5"
+    },
+    {
+      "ok": true,
+      "to": "submissions@goworldtravel.com",
+      "subject": "Story idea - budget European weekend breaks",
+      "gmailId": "1a072ed8345a9339"
+    },
+    {
+      "ok": true,
+      "to": "editorial@italymagazine.com",
+      "subject": "Pitch: cheapest European weekend flights data angle",
+      "gmailId": "1a072f13fd1b7165"
+    },
+    {
+      "ok": true,
+      "to": "editor@horizonguides.com",
+      "subject": "Story idea - budget European weekend breaks",
+      "gmailId": "1a072f5de9ca7930"
+    },
+    {
+      "ok": true,
+      "to": "kshapiro@travelagewest.com",
+      "subject": "Pitch: cheapest European weekend flights data angle",
+      "gmailId": "1a072f9e2ed635b4"
+    },
+    {
+      "ok": true,
+      "to": "mpoder@travelagewest.com",
+      "subject": "Story idea - budget European weekend breaks",
+      "gmailId": "1a072fd92c685a41"
+    },
+    {
+      "ok": true,
+      "to": "ectourismetravel@gmail.com",
+      "subject": "Guest article offer - cheap European weekend flights",
+      "gmailId": "1a073021a3d03387"
+    },
+    {
+      "ok": true,
+      "to": "info@mywanderstory.com",
+      "subject": "Collaboration idea for your travel readers",
+      "gmailId": "1a07306504432f77"
+    },
+    {
+      "ok": true,
+      "to": "info@weexplorecanada.com",
+      "subject": "Resource / link partnership - European weekend fares",
+      "gmailId": "1a0730a118e91e2f"
+    },
+    {
+      "ok": true,
+      "to": "hello@madelinemarquardt.com",
+      "subject": "Write-for-us pitch - European weekend trips under 100",
+      "gmailId": "1a0730eaabb511c1"
+    },
+    {
+      "ok": true,
+      "to": "tristina@loveatfirstadventure.com",
+      "subject": "Guest article offer - cheap European weekend flights",
+      "gmailId": "1a073136f8597713"
+    },
+    {
+      "ok": true,
+      "to": "mohitbangari97@gmail.com",
+      "subject": "Collaboration idea for your travel readers",
+      "gmailId": "1a073173f76ec869"
+    },
+    {
+      "ok": true,
+      "to": "mukikapupstravels@gmail.com",
+      "subject": "Resource / link partnership - European weekend fares",
+      "gmailId": "1a0731afc82cce29"
+    }
+  ]
+}

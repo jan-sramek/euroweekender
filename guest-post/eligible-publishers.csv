@@ -1,0 +1,22 @@
+priority,category,outlet,website,contact_email,status,pitch_angle,notes
+1-now,airport_editorial_blog,Billund Airport,https://www.bll.dk,dpr@bll.dk,sent_wave2,Cheap weekend trips from Billund,Travel blog Drømmerejsen
+1-now,airport_editorial_blog,East Midlands Airport,https://www.eastmidlandsairport.com,stephan.richeux@magairports.com,sent_wave2,Cheap weekend breaks from EMA,MAG contact
+1-now,airport_editorial_blog,London Luton,https://www.london-luton.co.uk,pressoffice@ltn.aero,sent_wave2,Cheap weekend breaks from Luton,City-break pages
+1-now,airport_editorial_blog,London Stansted,https://www.stanstedairport.com,mediacentre@stanstedairport.com,sent_wave2,Cheap weekend destinations from Stansted,Blog
+1-now,airport_editorial_blog,Finavia Helsinki,https://www.finavia.fi,comms@finavia.fi,sent_wave2,Weekend trips from Helsinki,Destinations angle
+1-now,uk_hyperlocal,Bristol24/7,https://www.bristol247.com,martin@bristol247.com,sent_wave2,Cheapest weekends from Bristol data story,Hyperlocal
+3-ok,travel_guest_post,MultiCityTrips,https://www.multicitytrips.com,trip@multicitytrips.com,sent_wave2,Money-saving European multi-city weekends,Soft pitch; bio link only
+3-ok,travel_guest_post,GoMad Nomad,https://gomadnomad.com,info@gomadnomad.com,sent_wave2,What a European weekend costs,Small real blog
+3-ok,travel_guest_post,Travelmag,https://www.travelmag.com,info@travelmag.com,sent_wave2,European weekend breaks on a budget,Guest post inbox
+3-ok,travel_guest_post,Travelbite,https://www.travelbite.co.uk,news@travelbite.co.uk,sent_wave2,Cheap European weekend flights guide,Used news@; old sarah@ may be stale
+3-ok,travel_guest_post_paid,Travel Begins at 40,https://www.travelbeginsat40.com,sales@travelbeginsat40.com,sent_wave2,Budget weekends for over-40s,Asked about fees
+3-ok,small_blog,Off Track Backpacking,http://www.offtrackbackacking.net,info@offtrackbackacking.com,sent_wave2,Backpacking Europe on weekend flights,Small / older blog
+3-ok,small_blog,Travel Tourister,https://www.traveltourister.com,info@traveltourister.com,sent_wave2,Budget European weekend city breaks,Accepts budget travel GPs
+4-later,airport_smaller,Milan Bergamo,https://www.milanbergamoairport.it,press@sacbo.it,sent_wave2,Weekends from Bergamo,
+4-later,airport_smaller,Charleroi,https://www.brussels-charleroi-airport.com,presse-bsca@charleroi-airport.com,sent_wave2,Weekends from Charleroi,
+4-later,airport_smaller,Southampton,https://www.southamptonairport.com,soumediacentre@southamptonairport.com,sent_wave2,Weekends from Southampton,
+4-later,airport_smaller,Cardiff,https://www.cardiff-airport.com,info@cwl.aero,sent_wave2,Weekends from Cardiff,General inbox
+4-later,airport_smaller,Cork,https://www.corkairport.com,barry.holland@corkairport.com,sent_wave2,Weekends from Cork,
+4-later,airport_smaller,Bournemouth/Exeter/Norwich DCA,https://www.bournemouthairport.com,airports@dca-pr.co.uk,sent_wave2,Offer free articles for RCA airports,One combined email
+skip,blog_no_commercial,Sophie's Suitcase,https://sophiessuitcase.com,sophiessuitcase@outlook.com,skipped,n/a,Says no commercial companies
+skip,blog_no_unpaid_links,Europe Up Close,https://europeupclose.com,info@europeupclose.com,skipped,n/a,Says no unpaid link-building

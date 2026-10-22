@@ -1,0 +1,752 @@
+[
+  {
+    "email": "presse@lyon-france.com",
+    "category": "tourism",
+    "org": "ONLYLYON Tourism"
+  },
+  {
+    "email": "press@visit.brussels",
+    "category": "tourism",
+    "org": "visit.brussels"
+  },
+  {
+    "email": "info@visitportoandnorth.travel",
+    "category": "tourism",
+    "org": "Visit Porto & North"
+  },
+  {
+    "email": "atl@visitlisboa.com",
+    "category": "tourism",
+    "org": "Visit Lisboa"
+  },
+  {
+    "email": "tourismus.presse@muenchen.de",
+    "category": "tourism",
+    "org": "simply Munich"
+  },
+  {
+    "email": "max.berger@muenchen.de",
+    "category": "tourism",
+    "org": "simply Munich Media Relations"
+  },
+  {
+    "email": "press@budapestbrand.hu",
+    "category": "tourism",
+    "org": "Budapest Brand"
+  },
+  {
+    "email": "media@helsinkipartners.com",
+    "category": "tourism",
+    "org": "MyHelsinki / Helsinki Partners"
+  },
+  {
+    "email": "info@visitoslo.com",
+    "category": "tourism",
+    "org": "VisitOSLO"
+  },
+  {
+    "email": "red@visitstockholm.com",
+    "category": "tourism",
+    "org": "Visit Stockholm"
+  },
+  {
+    "email": "julia.hylander@goteborg.com",
+    "category": "tourism",
+    "org": "Goteborg & Co"
+  },
+  {
+    "email": "info@goteborg.com",
+    "category": "tourism",
+    "org": "Goteborg & Co"
+  },
+  {
+    "email": "info@visitvalencia.com",
+    "category": "tourism",
+    "org": "Visit Valencia"
+  },
+  {
+    "email": "eva.fernandez@visitvalencia.com",
+    "category": "tourism",
+    "org": "Visit Valencia International PR"
+  },
+  {
+    "email": "visitasevilla@sevillacityoffice.es",
+    "category": "tourism",
+    "org": "Visita Sevilla"
+  },
+  {
+    "email": "a.perret@bordeaux-tourisme.com",
+    "category": "tourism",
+    "org": "Bordeaux Tourism"
+  },
+  {
+    "email": "s.gaillard@bordeaux-tourisme.com",
+    "category": "tourism",
+    "org": "Bordeaux Tourism Press"
+  },
+  {
+    "email": "l.graniczny@bordeaux-tourisme.com",
+    "category": "tourism",
+    "org": "Bordeaux Tourism Influencers"
+  },
+  {
+    "email": "s.lanza@turismotorino.org",
+    "category": "tourism",
+    "org": "Turismo Torino"
+  },
+  {
+    "email": "press@visitantwerpen.be",
+    "category": "tourism",
+    "org": "Visit Antwerpen"
+  },
+  {
+    "email": "pers-trade@stad.gent",
+    "category": "tourism",
+    "org": "Visit Gent"
+  },
+  {
+    "email": "k.heinen@rotterdampartners.nl",
+    "category": "tourism",
+    "org": "Rotterdam Partners"
+  },
+  {
+    "email": "c.schiebroek@rotterdampartners.nl",
+    "category": "tourism",
+    "org": "Rotterdam Partners Media"
+  },
+  {
+    "email": "irina.svidlov@tallinnlv.ee",
+    "category": "tourism",
+    "org": "Visit Tallinn"
+  },
+  {
+    "email": "press@visitbratislava.com",
+    "category": "tourism",
+    "org": "Visit Bratislava"
+  },
+  {
+    "email": "simeon.gonc@visitljubljana.si",
+    "category": "tourism",
+    "org": "Visit Ljubljana"
+  },
+  {
+    "email": "branka.gradisar@visitljubljana.si",
+    "category": "tourism",
+    "org": "Visit Ljubljana Corporate PR"
+  },
+  {
+    "email": "promidzba@infozagreb.hr",
+    "category": "tourism",
+    "org": "Zagreb Tourist Board Marketing"
+  },
+  {
+    "email": "info@infozagreb.hr",
+    "category": "tourism",
+    "org": "Zagreb Tourist Board"
+  },
+  {
+    "email": "presse@visitstrasbourg.fr",
+    "category": "tourism",
+    "org": "Visit Strasbourg"
+  },
+  {
+    "email": "marine.esch@toulouse-team.com",
+    "category": "tourism",
+    "org": "Toulouse Tourisme"
+  },
+  {
+    "email": "eleonora.alzetta@toulouse-team.com",
+    "category": "tourism",
+    "org": "Toulouse Team Press"
+  },
+  {
+    "email": "adallaporta@marseille-tourisme.com",
+    "category": "tourism",
+    "org": "Marseille Tourism Press"
+  },
+  {
+    "email": "sallemand@marseille-tourisme.com",
+    "category": "tourism",
+    "org": "Marseille Tourism Communications"
+  },
+  {
+    "email": "bankus@hamburg-tourismus.de",
+    "category": "tourism",
+    "org": "Hamburg Tourismus"
+  },
+  {
+    "email": "Judith.Bluemcke@koelntourismus.de",
+    "category": "tourism",
+    "org": "Cologne Tourism Press"
+  },
+  {
+    "email": "Claudia.Neumann@koelntourismus.de",
+    "category": "tourism",
+    "org": "Cologne Tourism Communications"
+  },
+  {
+    "email": "presse@infofrankfurt.de",
+    "category": "tourism",
+    "org": "Visit Frankfurt"
+  },
+  {
+    "email": "presse@dresden.info",
+    "category": "tourism",
+    "org": "Dresden Information"
+  },
+  {
+    "email": "gintare.kavaliunaite@govilnius.lt",
+    "category": "tourism",
+    "org": "Go Vilnius International PR"
+  },
+  {
+    "email": "aiste.uzusienyte@govilnius.lt",
+    "category": "tourism",
+    "org": "Go Vilnius Influencer Marketing"
+  },
+  {
+    "email": "mediji@riga.lv",
+    "category": "tourism",
+    "org": "Riga External Communication"
+  },
+  {
+    "email": "meet@liveriga.lv",
+    "category": "tourism",
+    "org": "Meet Riga"
+  },
+  {
+    "email": "marketing.mta@visitmalta.com",
+    "category": "tourism",
+    "org": "Malta Tourism Authority"
+  },
+  {
+    "email": "cytour@visitcyprus.com",
+    "category": "tourism",
+    "org": "Visit Cyprus"
+  },
+  {
+    "email": "promocionturismo@zaragoza.es",
+    "category": "tourism",
+    "org": "Zaragoza Turismo"
+  },
+  {
+    "email": "promocioneturismo@comune.palermo.it",
+    "category": "tourism",
+    "org": "Palermo Welcome Tourism"
+  },
+  {
+    "email": "assessorato.turismo@comune.napoli.it",
+    "category": "tourism",
+    "org": "Comune di Napoli Turismo"
+  },
+  {
+    "email": "info@visitverona.it",
+    "category": "tourism",
+    "org": "Visit Verona"
+  },
+  {
+    "email": "turismodoalgarve@turismodoalgarve.pt",
+    "category": "tourism",
+    "org": "Visit Algarve"
+  },
+  {
+    "email": "ata@visitalgarve.pt",
+    "category": "tourism",
+    "org": "Associacao Turismo do Algarve"
+  },
+  {
+    "email": "secretaria.turismo@xunta.gal",
+    "category": "tourism",
+    "org": "Turismo de Galicia"
+  },
+  {
+    "email": "sgtur.ctae@juntadeandalucia.es",
+    "category": "tourism",
+    "org": "Turismo Andalucia"
+  },
+  {
+    "email": "convention@um.krakow.pl",
+    "category": "tourism",
+    "org": "Krakow Convention Bureau"
+  },
+  {
+    "email": "magicznykrakow@um.krakow.pl",
+    "category": "tourism",
+    "org": "Magiczny Krakow"
+  },
+  {
+    "email": "promocja@go2warsaw.pl",
+    "category": "tourism",
+    "org": "Go To Warsaw"
+  },
+  {
+    "email": "sekretariat@go2warsaw.pl",
+    "category": "tourism",
+    "org": "Go To Warsaw"
+  },
+  {
+    "email": "internet@go2warsaw.pl",
+    "category": "tourism",
+    "org": "Go To Warsaw Digital"
+  },
+  {
+    "email": "presse@nice.fr",
+    "category": "tourism",
+    "org": "Nice Tourism / Ville de Nice"
+  },
+  {
+    "email": "press@nice-tourism.com",
+    "category": "tourism",
+    "org": "Nice Cote d Azur Tourism"
+  },
+  {
+    "email": "presse@nantes-tourisme.com",
+    "category": "tourism",
+    "org": "Nantes Tourism"
+  },
+  {
+    "email": "press@visitgent.be",
+    "category": "tourism",
+    "org": "Visit Gent"
+  },
+  {
+    "email": "info@visitbruges.be",
+    "category": "tourism",
+    "org": "Visit Bruges"
+  },
+  {
+    "email": "press@visithague.com",
+    "category": "tourism",
+    "org": "The Hague & Partners"
+  },
+  {
+    "email": "info@denhaag.com",
+    "category": "tourism",
+    "org": "Den Haag Marketing"
+  },
+  {
+    "email": "presse@salzburg.info",
+    "category": "tourism",
+    "org": "Salzburg Tourism"
+  },
+  {
+    "email": "presse@innsbruck.info",
+    "category": "tourism",
+    "org": "Innsbruck Tourism"
+  },
+  {
+    "email": "presse@graztourismus.at",
+    "category": "tourism",
+    "org": "Graz Tourism"
+  },
+  {
+    "email": "media@zuerich.com",
+    "category": "tourism",
+    "org": "Zurich Tourism"
+  },
+  {
+    "email": "presse@geneve.com",
+    "category": "tourism",
+    "org": "Geneve Tourisme"
+  },
+  {
+    "email": "media@basel.com",
+    "category": "tourism",
+    "org": "Basel Tourism"
+  },
+  {
+    "email": "press@visitluxembourg.com",
+    "category": "tourism",
+    "org": "Visit Luxembourg"
+  },
+  {
+    "email": "media@visitluxembourg.com",
+    "category": "tourism",
+    "org": "Visit Luxembourg Media"
+  },
+  {
+    "email": "press@visitreykjavik.is",
+    "category": "tourism",
+    "org": "Visit Reykjavik"
+  },
+  {
+    "email": "info@visitreykjavik.is",
+    "category": "tourism",
+    "org": "Visit Reykjavik"
+  },
+  {
+    "email": "press@belgrade-beat.rs",
+    "category": "tourism",
+    "org": "Belgrade Beat / TB"
+  },
+  {
+    "email": "press@tob.rs",
+    "category": "tourism",
+    "org": "Tourist Organization of Belgrade"
+  },
+  {
+    "email": "press@sofiatourism.bg",
+    "category": "tourism",
+    "org": "Sofia Tourism"
+  },
+  {
+    "email": "office@visitsofia.bg",
+    "category": "tourism",
+    "org": "Visit Sofia"
+  },
+  {
+    "email": "press@bucharesttourism.ro",
+    "category": "tourism",
+    "org": "Bucharest Tourism"
+  },
+  {
+    "email": "office@tourism-bucharest.com",
+    "category": "tourism",
+    "org": "Bucharest Tourism"
+  },
+  {
+    "email": "press@visitwroclaw.eu",
+    "category": "tourism",
+    "org": "Visit Wroclaw"
+  },
+  {
+    "email": "biuroprasowe@um.wroc.pl",
+    "category": "tourism",
+    "org": "Wroclaw City Press"
+  },
+  {
+    "email": "press@gdansk4u.pl",
+    "category": "tourism",
+    "org": "Gdansk Tourism"
+  },
+  {
+    "email": "media@visitgdansk.com",
+    "category": "tourism",
+    "org": "Visit Gdansk"
+  },
+  {
+    "email": "press@poznan.pl",
+    "category": "tourism",
+    "org": "Poznan Tourism"
+  },
+  {
+    "email": "turystyka@um.poznan.pl",
+    "category": "tourism",
+    "org": "Poznan Tourism Office"
+  },
+  {
+    "email": "press@visitmalaga.es",
+    "category": "tourism",
+    "org": "Visit Malaga"
+  },
+  {
+    "email": "prensa@malagaturismo.com",
+    "category": "tourism",
+    "org": "Malaga Turismo"
+  },
+  {
+    "email": "prensa@bilbaoturismo.net",
+    "category": "tourism",
+    "org": "Bilbao Turismo"
+  },
+  {
+    "email": "press@sansebastianturismoa.eus",
+    "category": "tourism",
+    "org": "San Sebastian Turismo"
+  },
+  {
+    "email": "info@visitsansebastian.com",
+    "category": "tourism",
+    "org": "Visit San Sebastian"
+  },
+  {
+    "email": "press@firenze.it",
+    "category": "tourism",
+    "org": "Firenze Turismo"
+  },
+  {
+    "email": "info@feelflorence.it",
+    "category": "tourism",
+    "org": "Feel Florence"
+  },
+  {
+    "email": "press@veneziaunica.it",
+    "category": "tourism",
+    "org": "Venezia Unica"
+  },
+  {
+    "email": "ufficiostampa@comune.venezia.it",
+    "category": "tourism",
+    "org": "Comune di Venezia Press"
+  },
+  {
+    "email": "press@yesmilano.it",
+    "category": "tourism",
+    "org": "YesMilano"
+  },
+  {
+    "email": "info@yesmilano.it",
+    "category": "tourism",
+    "org": "YesMilano"
+  },
+  {
+    "email": "press@bolognawelcome.com",
+    "category": "tourism",
+    "org": "Bologna Welcome"
+  },
+  {
+    "email": "info@bolognawelcome.com",
+    "category": "tourism",
+    "org": "Bologna Welcome"
+  },
+  {
+    "email": "pressoffice@bristolairport.com",
+    "category": "airport",
+    "org": "Bristol Airport"
+  },
+  {
+    "email": "gabinetedeprensa@aena.es",
+    "category": "airport",
+    "org": "Aena Corporate Press"
+  },
+  {
+    "email": "press@swedavia.se",
+    "category": "airport",
+    "org": "Swedavia"
+  },
+  {
+    "email": "communication@bordeaux.aeroport.fr",
+    "category": "airport",
+    "org": "Bordeaux Airport"
+  },
+  {
+    "email": "kgorria@aena.es",
+    "category": "airport",
+    "org": "Aena Northern Airports"
+  },
+  {
+    "email": "padamczyk@gtl.com.pl",
+    "category": "airport",
+    "org": "Katowice Airport"
+  },
+  {
+    "email": "corporate@hostelworld.com",
+    "category": "partner",
+    "org": "Hostelworld"
+  },
+  {
+    "email": "presse@aohostels.com",
+    "category": "partner",
+    "org": "a&o Hostels"
+  },
+  {
+    "email": "phillip.winter@aohostels.com",
+    "category": "partner",
+    "org": "a&o Hostels Cooperations"
+  },
+  {
+    "email": "generator@munchpr.com",
+    "category": "partner",
+    "org": "Generator Hostels PR"
+  },
+  {
+    "email": "pr@meininger-hotels.com",
+    "category": "partner",
+    "org": "MEININGER Hotels"
+  },
+  {
+    "email": "pia.berghoefer@meininger-hotels.com",
+    "category": "partner",
+    "org": "MEININGER Hotels PR"
+  },
+  {
+    "email": "press@eurail.com",
+    "category": "partner",
+    "org": "Eurail"
+  },
+  {
+    "email": "press@omio.com",
+    "category": "partner",
+    "org": "Omio"
+  },
+  {
+    "email": "Press@FlixBus.com",
+    "category": "partner",
+    "org": "FlixBus"
+  },
+  {
+    "email": "press@flixbus.co.uk",
+    "category": "partner",
+    "org": "FlixBus UK"
+  },
+  {
+    "email": "press@trainline.com",
+    "category": "partner",
+    "org": "Trainline"
+  },
+  {
+    "email": "social.mediauk@thetrainline.com",
+    "category": "partner",
+    "org": "Trainline Bloggers"
+  },
+  {
+    "email": "grcom@dfds.com",
+    "category": "partner",
+    "org": "DFDS Ferries"
+  },
+  {
+    "email": "Dover.PR@dfds.com",
+    "category": "partner",
+    "org": "DFDS Dover"
+  },
+  {
+    "email": "press@stenaline.com",
+    "category": "partner",
+    "org": "Stena Line"
+  },
+  {
+    "email": "pressoffice@brittanyferries.com",
+    "category": "partner",
+    "org": "Brittany Ferries"
+  },
+  {
+    "email": "press.office@eurostar.com",
+    "category": "partner",
+    "org": "Eurostar"
+  },
+  {
+    "email": "collaboration@eurostar.com",
+    "category": "partner",
+    "org": "Eurostar Partnerships"
+  },
+  {
+    "email": "press@tiqets.com",
+    "category": "partner",
+    "org": "Tiqets"
+  },
+  {
+    "email": "press@getyourguide.com",
+    "category": "partner",
+    "org": "GetYourGuide"
+  },
+  {
+    "email": "press@headout.com",
+    "category": "partner",
+    "org": "Headout"
+  },
+  {
+    "email": "press@klook.com",
+    "category": "partner",
+    "org": "Klook"
+  },
+  {
+    "email": "mediarelations@booking.com",
+    "category": "partner",
+    "org": "Booking.com"
+  },
+  {
+    "email": "emeapressoffice@tripadvisor.com",
+    "category": "partner",
+    "org": "Tripadvisor EMEA"
+  },
+  {
+    "email": "blog@headout.com",
+    "category": "editorial",
+    "org": "Headout Blog"
+  },
+  {
+    "email": "press@thepointsguy.com",
+    "category": "editorial",
+    "org": "The Points Guy"
+  },
+  {
+    "email": "partnerships@thepointsguy.com",
+    "category": "editorial",
+    "org": "The Points Guy Partnerships"
+  },
+  {
+    "email": "press@onemileatatime.com",
+    "category": "editorial",
+    "org": "One Mile at a Time"
+  },
+  {
+    "email": "press@atlasobscura.com",
+    "category": "editorial",
+    "org": "Atlas Obscura"
+  },
+  {
+    "email": "pr@culturetrip.com",
+    "category": "editorial",
+    "org": "Culture Trip"
+  },
+  {
+    "email": "partnerships@culturetrip.com",
+    "category": "partner",
+    "org": "Culture Trip Partnerships"
+  },
+  {
+    "email": "press@roughguides.com",
+    "category": "editorial",
+    "org": "Rough Guides"
+  },
+  {
+    "email": "info@wanderlust.co.uk",
+    "category": "editorial",
+    "org": "Wanderlust"
+  },
+  {
+    "email": "partnerships@wanderlustmagazine.com",
+    "category": "editorial",
+    "org": "Wanderlust Partnerships"
+  },
+  {
+    "email": "adam.lloyds@wanderlustmagazine.com",
+    "category": "editorial",
+    "org": "Wanderlust Commercial"
+  },
+  {
+    "email": "hello@timeout.com",
+    "category": "editorial",
+    "org": "Time Out"
+  },
+  {
+    "email": "travel.team@timeout.com",
+    "category": "editorial",
+    "org": "Time Out Travel"
+  },
+  {
+    "email": "media@travelradar.aero",
+    "category": "editorial",
+    "org": "Travel Radar"
+  },
+  {
+    "email": "emea_pr@kayak.com",
+    "category": "startup",
+    "org": "KAYAK EMEA"
+  },
+  {
+    "email": "media@hopper.com",
+    "category": "startup",
+    "org": "Hopper"
+  },
+  {
+    "email": "hello@indie-travel.com",
+    "category": "editorial",
+    "org": "Indie Travel"
+  },
+  {
+    "email": "hello@travelsofadam.com",
+    "category": "editorial",
+    "org": "Travels of Adam"
+  },
+  {
+    "email": "hello@travelwithamate.com",
+    "category": "editorial",
+    "org": "Travel with a Mate"
+  },
+  {
+    "email": "info@travelhackingmom.com",
+    "category": "editorial",
+    "org": "Travel Hacking Mom"
+  }
+]

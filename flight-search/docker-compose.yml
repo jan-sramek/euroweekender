@@ -118,6 +118,12 @@ services:
       umami-db:
         condition: service_healthy
     restart: unless-stopped
+    healthcheck:
+      test: ['CMD-SHELL', 'curl -f http://localhost:3000/api/heartbeat || wget -q -O /dev/null http://localhost:3000/api/heartbeat || exit 1']
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
 
 networks:
   default:

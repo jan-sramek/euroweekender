@@ -1,0 +1,178 @@
+tourism	julia.hylander@goteborg.com	Goteborg & Co
+tourism	info@goteborg.com	Goteborg & Co
+tourism	info@visitvalencia.com	Visit Valencia
+tourism	eva.fernandez@visitvalencia.com	Visit Valencia International PR
+tourism	visitasevilla@sevillacityoffice.es	Visita Sevilla
+tourism	a.perret@bordeaux-tourisme.com	Bordeaux Tourism
+tourism	s.gaillard@bordeaux-tourisme.com	Bordeaux Tourism Press
+tourism	l.graniczny@bordeaux-tourisme.com	Bordeaux Tourism Influencers
+tourism	s.lanza@turismotorino.org	Turismo Torino
+tourism	press@visitantwerpen.be	Visit Antwerpen
+tourism	pers-trade@stad.gent	Visit Gent
+tourism	press@visitgent.be	Visit Gent
+tourism	info@visitbruges.be	Visit Bruges
+tourism	k.heinen@rotterdampartners.nl	Rotterdam Partners
+tourism	c.schiebroek@rotterdampartners.nl	Rotterdam Partners Media
+tourism	info@denhaag.com	Den Haag Marketing
+tourism	irina.svidlov@tallinnlv.ee	Visit Tallinn
+tourism	press@visitbratislava.com	Visit Bratislava
+tourism	simeon.gonc@visitljubljana.si	Visit Ljubljana
+tourism	branka.gradisar@visitljubljana.si	Visit Ljubljana Corporate PR
+tourism	promidzba@infozagreb.hr	Zagreb Tourist Board Marketing
+tourism	info@infozagreb.hr	Zagreb Tourist Board
+tourism	presse@visitstrasbourg.fr	Visit Strasbourg
+tourism	marine.esch@toulouse-team.com	Toulouse Tourisme
+tourism	eleonora.alzetta@toulouse-team.com	Toulouse Team Press
+tourism	adallaporta@marseille-tourisme.com	Marseille Tourism Press
+tourism	sallemand@marseille-tourisme.com	Marseille Tourism Communications
+tourism	presse@nantes-tourisme.com	Nantes Tourism
+tourism	presse@nice.fr	Ville de Nice
+tourism	presse@dresden.info	Dresden Information
+tourism	gintare.kavaliunaite@govilnius.lt	Go Vilnius International PR
+tourism	aiste.uzusienyte@govilnius.lt	Go Vilnius Influencer Marketing
+tourism	mediji@riga.lv	Riga External Communication
+tourism	meet@liveriga.lv	Meet Riga
+tourism	marketing.mta@visitmalta.com	Malta Tourism Authority
+tourism	cytour@visitcyprus.com	Visit Cyprus
+tourism	promocionturismo@zaragoza.es	Zaragoza Turismo
+tourism	promocioneturismo@comune.palermo.it	Palermo Welcome Tourism
+tourism	assessorato.turismo@comune.napoli.it	Comune di Napoli Turismo
+tourism	info@visitverona.it	Visit Verona
+tourism	turismodoalgarve@turismodoalgarve.pt	Visit Algarve
+tourism	ata@visitalgarve.pt	Associacao Turismo do Algarve
+tourism	secretaria.turismo@xunta.gal	Turismo de Galicia
+tourism	convention@um.krakow.pl	Krakow Convention Bureau
+tourism	magicznykrakow@um.krakow.pl	Magiczny Krakow
+tourism	promocja@go2warsaw.pl	Go To Warsaw
+tourism	internet@go2warsaw.pl	Go To Warsaw Digital
+tourism	presse@salzburg.info	Salzburg Tourism
+tourism	presse@innsbruck.info	Innsbruck Tourism
+tourism	presse@graztourismus.at	Graz Tourism
+tourism	media@basel.com	Basel Tourism
+tourism	press@visitluxembourg.com	Visit Luxembourg
+tourism	media@visitluxembourg.com	Visit Luxembourg Media
+tourism	info@visitreykjavik.is	Visit Reykjavik
+tourism	press@visitwroclaw.eu	Visit Wroclaw
+tourism	biuroprasowe@um.wroc.pl	Wroclaw City Press
+tourism	media@visitgdansk.com	Visit Gdansk
+tourism	turystyka@um.poznan.pl	Poznan Tourism Office
+tourism	prensa@malagaturismo.com	Malaga Turismo
+tourism	prensa@bilbaoturismo.net	Bilbao Turismo
+tourism	info@visitsansebastian.com	Visit San Sebastian
+tourism	info@feelflorence.it	Feel Florence
+tourism	info@bolognawelcome.com	Bologna Welcome
+tourism	press@bolognawelcome.com	Bologna Welcome Press
+tourism	info@yesmilano.it	YesMilano
+tourism	office@visitsofia.bg	Visit Sofia
+tourism	press@tob.rs	Tourist Organization of Belgrade
+tourism	sgtur.ctae@juntadeandalucia.es	Turismo Andalucia
+airport	pressoffice@bristolairport.com	Bristol Airport
+airport	communication@bordeaux.aeroport.fr	Bordeaux Airport
+airport	padamczyk@gtl.com.pl	Katowice Airport
+partner	presse@aohostels.com	a&o Hostels
+partner	phillip.winter@aohostels.com	a&o Hostels Cooperations
+partner	generator@munchpr.com	Generator Hostels PR
+partner	pr@meininger-hotels.com	MEININGER Hotels
+partner	pia.berghoefer@meininger-hotels.com	MEININGER Hotels PR
+partner	grcom@dfds.com	DFDS Ferries
+partner	Dover.PR@dfds.com	DFDS Dover
+partner	press@stenaline.com	Stena Line
+partner	pressoffice@brittanyferries.com	Brittany Ferries
+editorial	media@travelradar.aero	Travel Radar
+editorial	hello@indie-travel.com	Indie Travel
+editorial	hello@travelsofadam.com	Travels of Adam
+editorial	hello@travelwithamate.com	Travel with a Mate
+editorial	info@travelhackingmom.com	Travel Hacking Mom
+editorial	info@tinyhouseblog.com	Tiny House Blog
+tourism	press@visitbergen.com	Visit Bergen
+tourism	info@visitbergen.com	Visit Bergen
+tourism	press@visittampere.fi	Visit Tampere
+tourism	info@visittampere.fi	Visit Tampere
+tourism	press@visitrostock.com	Visit Rostock
+tourism	presse@leipzig.travel	Leipzig Travel
+tourism	presse@hannover.de	Hannover Marketing
+tourism	presse@visit-hannover.com	Visit Hannover
+tourism	presse@nuernberg.de	Nuernberg Tourism
+tourism	tourismus@nuernberg.de	Nuernberg Tourism
+tourism	presse@freiburg.de	Freiburg Tourism
+tourism	info@visitfreiburg.de	Visit Freiburg
+tourism	presse@aachen-tourismus.de	Aachen Tourism
+tourism	info@aachen-tourismus.de	Aachen Tourism
+tourism	presse@muenster.de	Muenster Marketing
+tourism	tourismus@muenster.de	Muenster Tourism
+tourism	info@visitleuven.be	Visit Leuven
+tourism	press@visitleuven.be	Visit Leuven Press
+tourism	info@visitmechelen.be	Visit Mechelen
+tourism	press@utrecht.nl	Visit Utrecht
+tourism	info@visit-utrecht.com	Visit Utrecht
+tourism	pers@eindhoven.nl	Eindhoven City
+tourism	info@thisiseindhoven.com	This is Eindhoven
+tourism	press@visitgroningen.nl	Visit Groningen
+tourism	info@visitgroningen.nl	Visit Groningen
+tourism	press@visithaaglanden.nl	Visit Haaglanden
+tourism	info@visitmaastricht.com	Visit Maastricht
+tourism	press@visitmaastricht.com	Visit Maastricht Press
+tourism	presse@linz.at	Linz Tourism
+tourism	info@linztourismus.at	Linz Tourismus
+tourism	presse@klagenfurt.at	Klagenfurt Tourism
+tourism	info@visitklagenfurt.at	Visit Klagenfurt
+tourism	press@visitsplit.com	Visit Split
+tourism	info@visitsplit.com	Visit Split
+tourism	press@tzdubrovnik.hr	Dubrovnik Tourist Board
+tourism	info@tzdubrovnik.hr	Dubrovnik Tourist Board
+tourism	press@visitpula.hr	Visit Pula
+tourism	info@pulainfo.hr	Pula Info
+tourism	press@visitrijeka.hr	Visit Rijeka
+tourism	info@visitrijeka.hr	Visit Rijeka
+tourism	press@visitsibenik.hr	Visit Sibenik
+tourism	info@sibenik-tourism.hr	Sibenik Tourism
+tourism	press@visitmaribor.si	Visit Maribor
+tourism	info@maribor-pohorje.si	Maribor Pohorje
+tourism	press@visitbanska.sk	Banska Bystrica
+tourism	info@visitkosice.eu	Visit Kosice
+tourism	press@visitkosice.eu	Visit Kosice Press
+tourism	info@visitbrno.cz	Visit Brno
+tourism	press@gotobrno.cz	Go To Brno
+tourism	info@ticbrno.cz	TIC Brno
+tourism	info@visitplzen.eu	Visit Plzen
+tourism	press@visitceskebudejovice.cz	Ceske Budejovice
+tourism	info@visitolomouc.cz	Visit Olomouc
+tourism	tourism@olomouc.eu	Olomouc Tourism
+tourism	info@visitpardubice.com	Visit Pardubice
+tourism	info@visitszombathely.hu	Visit Szombathely
+tourism	info@visittorun.pl	Visit Torun
+tourism	turystyka@um.torun.pl	Torun Tourism
+tourism	info@visitlublin.pl	Visit Lublin
+tourism	turystyka@lublin.eu	Lublin Tourism
+tourism	info@visitkatowice.eu	Visit Katowice
+tourism	press@visitkatowice.eu	Visit Katowice Press
+tourism	info@visitbialystok.com	Visit Bialystok
+tourism	info@visitrzeszow.pl	Visit Rzeszow
+tourism	press@visitrouen.fr	Visit Rouen
+tourism	presse@rouentourisme.com	Rouen Tourisme
+tourism	presse@reims-tourisme.com	Reims Tourisme
+tourism	info@reims-tourisme.com	Reims Tourisme
+tourism	presse@dijon-tourisme.com	Dijon Tourisme
+tourism	info@destinationdijon.com	Destination Dijon
+tourism	presse@amiens-tourisme.com	Amiens Tourisme
+tourism	info@amiens-tourisme.com	Amiens Tourisme
+tourism	presse@angersloiretourisme.com	Angers Loire Tourisme
+tourism	info@angersloiretourisme.com	Angers Loire Tourisme
+tourism	presse@rennes-tourisme.com	Rennes Tourisme
+tourism	info@tourisme-rennes.com	Tourisme Rennes
+tourism	presse@metz.fr	Metz Tourism
+tourism	info@tourismemetz.com	Tourisme Metz
+tourism	presse@nancy-tourisme.fr	Nancy Tourisme
+tourism	info@nancy-tourisme.fr	Nancy Tourisme
+tourism	info@visitgenova.it	Visit Genova
+tourism	press@visitgenoa.it	Visit Genoa
+tourism	info@visitpadova.it	Visit Padova
+tourism	info@turismopadova.it	Turismo Padova
+tourism	info@visittrieste.it	Visit Trieste
+tourism	turismo@comune.trieste.it	Trieste Turismo
+tourism	info@visitparma.it	Visit Parma
+tourism	info@turismo.parma.it	Turismo Parma
+tourism	info@visitmodena.it	Visit Modena
+tourism	info@visitperugia.it	Visit Perugia
+tourism	info@umbriatourism.it	Umbria Tourism
+tourism	press@umbriatourism.it	Umbria Tourism Press

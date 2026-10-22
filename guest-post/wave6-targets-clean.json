@@ -1,0 +1,1346 @@
+[
+  {
+    "category": "tourism",
+    "email": "presse@visitberlin.de",
+    "org": "visitBerlin",
+    "note": "verified press"
+  },
+  {
+    "category": "tourism",
+    "email": "presstrip@visitberlin.de",
+    "org": "visitBerlin",
+    "note": "press trips"
+  },
+  {
+    "category": "tourism",
+    "email": "hallo@visitberlin.de",
+    "org": "visitBerlin",
+    "note": "general"
+  },
+  {
+    "category": "tourism",
+    "email": "pressoffice@iamsterdam.com",
+    "org": "I amsterdam",
+    "note": "verified"
+  },
+  {
+    "category": "tourism",
+    "email": "press@amsterdam.nl",
+    "org": "City of Amsterdam",
+    "note": "filming/press"
+  },
+  {
+    "category": "tourism",
+    "email": "presse@parisjetaime.com",
+    "org": "Paris je taime",
+    "note": "verified"
+  },
+  {
+    "category": "tourism",
+    "email": "ideferran@parisjetaime.com",
+    "org": "Paris je taime",
+    "note": "media lead"
+  },
+  {
+    "category": "tourism",
+    "email": "comunicacion@esmadrid.com",
+    "org": "Madrid Destino",
+    "note": "verified"
+  },
+  {
+    "category": "tourism",
+    "email": "press@vienna.info",
+    "org": "Vienna Tourist Board",
+    "note": "verified"
+  },
+  {
+    "category": "tourism",
+    "email": "wtv@vienna.info",
+    "org": "Vienna Tourist Board",
+    "note": "general"
+  },
+  {
+    "category": "tourism",
+    "email": "media@woco.dk",
+    "org": "Wonderful Copenhagen",
+    "note": "verified editorial"
+  },
+  {
+    "category": "tourism",
+    "email": "collabs@woco.dk",
+    "org": "Wonderful Copenhagen",
+    "note": "collabs"
+  },
+  {
+    "category": "tourism",
+    "email": "woco@woco.dk",
+    "org": "Wonderful Copenhagen",
+    "note": "general"
+  },
+  {
+    "category": "tourism",
+    "email": "k.janderova@prague.eu",
+    "org": "Prague City Tourism",
+    "note": "spokeswoman"
+  },
+  {
+    "category": "tourism",
+    "email": "l.davidova@prague.eu",
+    "org": "Prague City Tourism",
+    "note": "PR"
+  },
+  {
+    "category": "tourism",
+    "email": "s.vachova@prague.eu",
+    "org": "Prague City Tourism",
+    "note": "PR"
+  },
+  {
+    "category": "tourism",
+    "email": "press@marketingmanchester.com",
+    "org": "Visit Manchester",
+    "note": "verified"
+  },
+  {
+    "category": "tourism",
+    "email": "press@wmgrowth.com",
+    "org": "Visit Birmingham",
+    "note": "verified"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitwest.co.uk",
+    "org": "Visit West / Bristol Bath",
+    "note": "verified"
+  },
+  {
+    "category": "tourism",
+    "email": "susie.bowers@visitwest.co.uk",
+    "org": "Visit Bristol",
+    "note": "PR"
+  },
+  {
+    "category": "tourism",
+    "email": "emma.frayling@visitwest.co.uk",
+    "org": "Visit Bath",
+    "note": "PR"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitberlin.de",
+    "org": "visitBerlin",
+    "note": "alt"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitberlin.de",
+    "org": "visitBerlin",
+    "note": "alt"
+  },
+  {
+    "category": "tourism",
+    "email": "presse@germany.travel",
+    "org": "GNTB Germany",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@germany.travel",
+    "org": "GNTB Germany",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@holland.com",
+    "org": "NBTC Holland",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@holland.com",
+    "org": "NBTC Holland",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@spain.info",
+    "org": "Turespana",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@spain.info",
+    "org": "Turespana",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@austria.info",
+    "org": "Austria Tourism",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@austria.info",
+    "org": "Austria Tourism",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@myswitzerland.com",
+    "org": "Switzerland Tourism",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@myswitzerland.com",
+    "org": "Switzerland Tourism",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitbritain.com",
+    "org": "VisitBritain",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitbritain.com",
+    "org": "VisitBritain",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitscotland.com",
+    "org": "VisitScotland",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitscotland.com",
+    "org": "VisitScotland",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitengland.com",
+    "org": "VisitEngland",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitengland.com",
+    "org": "VisitEngland",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitwales.com",
+    "org": "Visit Wales",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitwales.com",
+    "org": "Visit Wales",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitireland.com",
+    "org": "Tourism Ireland",
+    "note": "alt"
+  },
+  {
+    "category": "tourism",
+    "email": "media@tourismireland.com",
+    "org": "Tourism Ireland",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@ireland.com",
+    "org": "Tourism Ireland",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitdenmark.com",
+    "org": "VisitDenmark",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitdenmark.com",
+    "org": "VisitDenmark",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitnorway.com",
+    "org": "VisitNorway",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitnorway.com",
+    "org": "VisitNorway",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitsweden.com",
+    "org": "VisitSweden",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitsweden.com",
+    "org": "VisitSweden",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitfinland.com",
+    "org": "VisitFinland",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitfinland.com",
+    "org": "VisitFinland",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitportugal.com",
+    "org": "VisitPortugal",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitportugal.com",
+    "org": "VisitPortugal",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitlisboa.com",
+    "org": "Visit Lisboa",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@lisboa.pt",
+    "org": "Lisbon tourism",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@enit.it",
+    "org": "ENIT Italy",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@italia.it",
+    "org": "Italia.it",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@turismoroma.it",
+    "org": "Rome tourism",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@turismoroma.it",
+    "org": "Rome tourism",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@barcelonaturisme.com",
+    "org": "Barcelona Turisme",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@barcelonaturisme.com",
+    "org": "Barcelona Turisme",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@esmadrid.com",
+    "org": "Madrid tourism",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@esmadrid.com",
+    "org": "Madrid tourism",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@parisinfo.com",
+    "org": "Paris Info",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@parisinfo.com",
+    "org": "Paris Info",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@budapestinfo.hu",
+    "org": "Budapest Info",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@budapestinfo.hu",
+    "org": "Budapest Info",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@iamsterdam.com",
+    "org": "I amsterdam",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@iamsterdam.com",
+    "org": "I amsterdam",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@france.fr",
+    "org": "Atout France",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@france.fr",
+    "org": "Atout France",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@atout-france.fr",
+    "org": "Atout France",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visiteurope.com",
+    "org": "VisitEurope",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitbristol.co.uk",
+    "org": "Visit Bristol",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitbristol.co.uk",
+    "org": "Visit Bristol",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitbelfast.com",
+    "org": "Visit Belfast",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitbelfast.com",
+    "org": "Visit Belfast",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@visitdublin.com",
+    "org": "Visit Dublin",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitdublin.com",
+    "org": "Visit Dublin",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@edinburgh.org",
+    "org": "Edinburgh tourism",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitedinburgh.com",
+    "org": "Visit Edinburgh",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@peoplemakeglasgow.com",
+    "org": "People Make Glasgow",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@glasgowlife.org.uk",
+    "org": "Glasgow Life",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "media@liverpool.com",
+    "org": "Visit Liverpool",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitliverpool.com",
+    "org": "Visit Liverpool",
+    "note": "press"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitmanchester.com",
+    "org": "Visit Manchester",
+    "note": "alt"
+  },
+  {
+    "category": "tourism",
+    "email": "media@marketingmanchester.com",
+    "org": "Marketing Manchester",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "media@marketingbirmingham.com",
+    "org": "Marketing Birmingham",
+    "note": "media"
+  },
+  {
+    "category": "tourism",
+    "email": "press@visitbirmingham.com",
+    "org": "Visit Birmingham",
+    "note": "alt"
+  },
+  {
+    "category": "tourism",
+    "email": "visitorinformation@manchester.gov.uk",
+    "org": "Manchester VIC",
+    "note": "info"
+  },
+  {
+    "category": "deals",
+    "email": "tips@secretflying.com",
+    "org": "Secret Flying",
+    "note": "tips"
+  },
+  {
+    "category": "deals",
+    "email": "press@secretflying.com",
+    "org": "Secret Flying",
+    "note": "press"
+  },
+  {
+    "category": "deals",
+    "email": "tips@theflightdeal.com",
+    "org": "The Flight Deal",
+    "note": "tips"
+  },
+  {
+    "category": "deals",
+    "email": "destinations@theflightdeal.com",
+    "org": "The Flight Deal",
+    "note": "destinations"
+  },
+  {
+    "category": "deals",
+    "email": "hello@theflightdeal.com",
+    "org": "The Flight Deal",
+    "note": "hello"
+  },
+  {
+    "category": "deals",
+    "email": "tips@going.com",
+    "org": "Going formerly Scotts",
+    "note": "tips"
+  },
+  {
+    "category": "deals",
+    "email": "press@going.com",
+    "org": "Going",
+    "note": "press"
+  },
+  {
+    "category": "deals",
+    "email": "hello@going.com",
+    "org": "Going",
+    "note": "hello"
+  },
+  {
+    "category": "deals",
+    "email": "ahoy@holidaypirates.com",
+    "org": "Holiday Pirates",
+    "note": "ahoy"
+  },
+  {
+    "category": "deals",
+    "email": "press@holidaypirates.com",
+    "org": "Holiday Pirates",
+    "note": "press"
+  },
+  {
+    "category": "deals",
+    "email": "hello@holidaypirates.com",
+    "org": "Holiday Pirates",
+    "note": "hello"
+  },
+  {
+    "category": "deals",
+    "email": "hello@jacksflightclub.com",
+    "org": "Jacks Flight Club",
+    "note": "hello"
+  },
+  {
+    "category": "deals",
+    "email": "press@jacksflightclub.com",
+    "org": "Jacks Flight Club",
+    "note": "press"
+  },
+  {
+    "category": "deals",
+    "email": "jack@jacksflightclub.com",
+    "org": "Jacks Flight Club",
+    "note": "founder"
+  },
+  {
+    "category": "deals",
+    "email": "hello@dollarflightclub.com",
+    "org": "Dollar Flight Club",
+    "note": "hello"
+  },
+  {
+    "category": "deals",
+    "email": "press@dollarflightclub.com",
+    "org": "Dollar Flight Club",
+    "note": "press"
+  },
+  {
+    "category": "deals",
+    "email": "hello@travelzoo.com",
+    "org": "Travelzoo",
+    "note": "hello"
+  },
+  {
+    "category": "deals",
+    "email": "press@travelzoo.com",
+    "org": "Travelzoo",
+    "note": "press"
+  },
+  {
+    "category": "deals",
+    "email": "blog@edreams.com",
+    "org": "eDreams blog",
+    "note": "blog"
+  },
+  {
+    "category": "deals",
+    "email": "press@edreams.com",
+    "org": "eDreams",
+    "note": "press"
+  },
+  {
+    "category": "deals",
+    "email": "hello@edreams.com",
+    "org": "eDreams",
+    "note": "hello"
+  },
+  {
+    "category": "partner",
+    "email": "corporate@hostelworld.com",
+    "org": "Hostelworld",
+    "note": "corporate press"
+  },
+  {
+    "category": "partner",
+    "email": "partnerships@hostelworld.com",
+    "org": "Hostelworld",
+    "note": "partnerships"
+  },
+  {
+    "category": "partner",
+    "email": "presshw@hostelworld.com",
+    "org": "Hostelworld",
+    "note": "press"
+  },
+  {
+    "category": "partner",
+    "email": "affiliates@hostelworld.com",
+    "org": "Hostelworld",
+    "note": "affiliates"
+  },
+  {
+    "category": "partner",
+    "email": "holidays.pressoffice@easyjet.com",
+    "org": "easyJet holidays",
+    "note": "press"
+  },
+  {
+    "category": "partner",
+    "email": "press@getyourguide.com",
+    "org": "GetYourGuide",
+    "note": "press"
+  },
+  {
+    "category": "partner",
+    "email": "media@getyourguide.com",
+    "org": "GetYourGuide",
+    "note": "media"
+  },
+  {
+    "category": "partner",
+    "email": "hello@getyourguide.com",
+    "org": "GetYourGuide",
+    "note": "hello"
+  },
+  {
+    "category": "partner",
+    "email": "press@tiqets.com",
+    "org": "Tiqets",
+    "note": "press"
+  },
+  {
+    "category": "partner",
+    "email": "press@musement.com",
+    "org": "Musement",
+    "note": "press"
+  },
+  {
+    "category": "partner",
+    "email": "hello@musement.com",
+    "org": "Musement",
+    "note": "hello"
+  },
+  {
+    "category": "partner",
+    "email": "hello@withlocals.com",
+    "org": "WithLocals",
+    "note": "hello"
+  },
+  {
+    "category": "partner",
+    "email": "press@withlocals.com",
+    "org": "WithLocals",
+    "note": "press"
+  },
+  {
+    "category": "partner",
+    "email": "hello@spottedbylocals.com",
+    "org": "Spotted by Locals",
+    "note": "hello"
+  },
+  {
+    "category": "partner",
+    "email": "collaborate@likealocalguide.com",
+    "org": "Like A Local Guide",
+    "note": "collab"
+  },
+  {
+    "category": "partner",
+    "email": "info@likealocalguide.com",
+    "org": "Like A Local Guide",
+    "note": "info"
+  },
+  {
+    "category": "partner",
+    "email": "hello@citybreaks.co.uk",
+    "org": "City Breaks UK",
+    "note": "hello"
+  },
+  {
+    "category": "partner",
+    "email": "hello@getawaybreaks.co.uk",
+    "org": "Getaway Breaks",
+    "note": "hello"
+  },
+  {
+    "category": "partner",
+    "email": "hello@weekendaway.co.uk",
+    "org": "Weekend Away",
+    "note": "hello"
+  },
+  {
+    "category": "partner",
+    "email": "info@shortbreaks.com",
+    "org": "Short Breaks",
+    "note": "info"
+  },
+  {
+    "category": "partner",
+    "email": "info@citygetaways.eu",
+    "org": "City Getaways",
+    "note": "info"
+  },
+  {
+    "category": "partner",
+    "email": "hello@europeancityguide.com",
+    "org": "European City Guide",
+    "note": "hello"
+  },
+  {
+    "category": "partner",
+    "email": "hello@basictravelguide.com",
+    "org": "Basic Travel Guide",
+    "note": "hello"
+  },
+  {
+    "category": "airport",
+    "email": "press@swedavia.se",
+    "org": "Swedavia",
+    "note": "press"
+  },
+  {
+    "category": "airport",
+    "email": "gabinetedeprensa@aena.es",
+    "org": "Aena",
+    "note": "press"
+  },
+  {
+    "category": "airport",
+    "email": "marketing@ltn.aero",
+    "org": "Luton",
+    "note": "marketing"
+  },
+  {
+    "category": "airport",
+    "email": "marketing@stanstedairport.com",
+    "org": "Stansted",
+    "note": "marketing"
+  },
+  {
+    "category": "airport",
+    "email": "marketing@liverpoolairport.com",
+    "org": "Liverpool",
+    "note": "marketing"
+  },
+  {
+    "category": "airport",
+    "email": "adam.jupp@magairports.com",
+    "org": "MAG",
+    "note": "media"
+  },
+  {
+    "category": "airport",
+    "email": "communications@maltairport.com",
+    "org": "Malta Airport",
+    "note": "comms"
+  },
+  {
+    "category": "airport",
+    "email": "denisa.hejtmankova@prg.aero",
+    "org": "Prague Airport",
+    "note": "PR"
+  },
+  {
+    "category": "airport",
+    "email": "monika.chylaszek@krakowairport.pl",
+    "org": "Krakow Airport",
+    "note": "PR"
+  },
+  {
+    "category": "airport",
+    "email": "rufbereitschaft.presse@fraport.de",
+    "org": "Fraport",
+    "note": "urgent press"
+  },
+  {
+    "category": "airport",
+    "email": "lisbon.airport@ana.pt",
+    "org": "Lisbon ANA",
+    "note": "ops"
+  },
+  {
+    "category": "airport",
+    "email": "media@ana.pt",
+    "org": "ANA Portugal",
+    "note": "media"
+  },
+  {
+    "category": "airport",
+    "email": "press@ana.pt",
+    "org": "ANA Portugal",
+    "note": "press"
+  },
+  {
+    "category": "airport",
+    "email": "outofhourspress@bristolairport.com",
+    "org": "Bristol Airport",
+    "note": "ooh press"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@wanderlust.co.uk",
+    "org": "Wanderlust",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "contribute@goabroad.com",
+    "org": "GoAbroad",
+    "note": "contribute"
+  },
+  {
+    "category": "editorial",
+    "email": "editor@transitionsabroad.com",
+    "org": "Transitions Abroad",
+    "note": "editor"
+  },
+  {
+    "category": "editorial",
+    "email": "editor@vergemagazine.com",
+    "org": "Verge Magazine",
+    "note": "editor"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@bemytravelmuse.com",
+    "org": "Be My Travel Muse",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@goatsontheroad.com",
+    "org": "Goats on the Road",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "collaborate@goatsontheroad.com",
+    "org": "Goats on the Road",
+    "note": "collab"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@indie-travel.com",
+    "org": "Indie Travel",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@jonesaroundtheworld.com",
+    "org": "Jones Around the World",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@locationrebel.com",
+    "org": "Location Rebel",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@mappingmegan.com",
+    "org": "Mapping Megan",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "collaborate@mappingmegan.com",
+    "org": "Mapping Megan",
+    "note": "collab"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@shegoesglobal.com",
+    "org": "She Goes Global",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@solotravelerworld.com",
+    "org": "Solo Traveler World",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@theblondeabroad.com",
+    "org": "The Blonde Abroad",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "collaborate@theblondeabroad.com",
+    "org": "The Blonde Abroad",
+    "note": "collab"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@travelsofadam.com",
+    "org": "Travels of Adam",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@travelwithamate.com",
+    "org": "Travel with a Mate",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "info@outoftownblog.com",
+    "org": "Out of Town Blog",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@tinyhouseblog.com",
+    "org": "Tiny House Blog",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@toomanyadapters.com",
+    "org": "Too Many Adapters",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@travelhackingmom.com",
+    "org": "Travel Hacking Mom",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@vagabondjourney.com",
+    "org": "Vagabond Journey",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "collaborate@trip101.com",
+    "org": "Trip101",
+    "note": "collab"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@drifttravel.com",
+    "org": "Drift Travel",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@gnomad.com",
+    "org": "Gnomad",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "editor@traveldailynews.com",
+    "org": "TravelDailyNews",
+    "note": "editor"
+  },
+  {
+    "category": "editorial",
+    "email": "editor@eturbonews.com",
+    "org": "eTurboNews",
+    "note": "editor"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@tourradar.com",
+    "org": "TourRadar",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "press@tourradar.com",
+    "org": "TourRadar",
+    "note": "press"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@frommers.com",
+    "org": "Frommers",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "info@fodors.com",
+    "org": "Fodors",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@luxevoyager.com",
+    "org": "Luxe Voyager",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "info@aluxurytravelblog.com",
+    "org": "A Luxury Travel Blog",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@intheknowtraveler.com",
+    "org": "In the Know Traveler",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@travelpocketguide.com",
+    "org": "Travel Pocket Guide",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@traveltweaks.com",
+    "org": "Travel Tweaks",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "submit@traveliyo.com",
+    "org": "Traveliyo",
+    "note": "submit"
+  },
+  {
+    "category": "editorial",
+    "email": "editor@travelchasm.com",
+    "org": "Travel Chasm",
+    "note": "editor"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@thinkingoftravel.com",
+    "org": "Thinking of Travel",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@travelinglife.com",
+    "org": "Traveling Life",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@travellerkaka.com",
+    "org": "Traveller Kaka",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@travelpride.com",
+    "org": "Travel Pride",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@travelsworld.com",
+    "org": "Travels World",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@universalttraveller.com.au",
+    "org": "Universal Traveller",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "info@asiatraveltalk.com",
+    "org": "Asia Travel Talk",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@campingforwomen.com",
+    "org": "Camping for Women",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@gapyearescape.com",
+    "org": "Gap Year Escape",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@mymagicearth.com",
+    "org": "My Magic Earth",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@travelingticker.com",
+    "org": "Traveling Ticker",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "collaborate@gapyear.com",
+    "org": "Gap Year",
+    "note": "collab"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@gapyear.com",
+    "org": "Gap Year",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "info@gapyear.com",
+    "org": "Gap Year",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "collaborate@traveldaily.com",
+    "org": "Travel Daily",
+    "note": "collab"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@pommietravels.com",
+    "org": "Pommie Travels",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@snowys.com.au",
+    "org": "Snowys",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@dubai-travelblog.com",
+    "org": "Dubai Travel Blog",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@campervanlife.com",
+    "org": "Campervan Life",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "editor@divemagazine.com",
+    "org": "Dive Magazine",
+    "note": "editor"
+  },
+  {
+    "category": "editorial",
+    "email": "editor@ecotourismnet.com",
+    "org": "Ecotourism Net",
+    "note": "editor"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@ecotourismnet.com",
+    "org": "Ecotourism Net",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "info@ecotourismnet.com",
+    "org": "Ecotourism Net",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@justluxe.com",
+    "org": "JustLuxe",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "info@luxtravelblogger.com",
+    "org": "Lux Travel Blogger",
+    "note": "info"
+  },
+  {
+    "category": "editorial",
+    "email": "hello@royalthailandtours.com",
+    "org": "Royal Thailand Tours",
+    "note": "hello"
+  },
+  {
+    "category": "editorial",
+    "email": "contact@breakaway.co.uk",
+    "org": "Breakaway",
+    "note": "contact"
+  },
+  {
+    "category": "startup",
+    "email": "hello@producthunt.com",
+    "org": "Product Hunt",
+    "note": "hello"
+  },
+  {
+    "category": "startup",
+    "email": "support@producthunt.com",
+    "org": "Product Hunt",
+    "note": "support"
+  },
+  {
+    "category": "startup",
+    "email": "hi@betalist.com",
+    "org": "BetaList",
+    "note": "hi"
+  },
+  {
+    "category": "startup",
+    "email": "submit@betalist.com",
+    "org": "BetaList",
+    "note": "submit"
+  },
+  {
+    "category": "startup",
+    "email": "contact@launchingnext.com",
+    "org": "Launching Next",
+    "note": "contact"
+  },
+  {
+    "category": "startup",
+    "email": "hello@saasworthy.com",
+    "org": "SaaSWorthy",
+    "note": "hello"
+  },
+  {
+    "category": "startup",
+    "email": "contact@alternativeto.net",
+    "org": "AlternativeTo",
+    "note": "contact"
+  },
+  {
+    "category": "startup",
+    "email": "press@crunchbase.com",
+    "org": "Crunchbase",
+    "note": "press"
+  },
+  {
+    "category": "startup",
+    "email": "hello@indiehackers.com",
+    "org": "Indie Hackers",
+    "note": "hello"
+  }
+]

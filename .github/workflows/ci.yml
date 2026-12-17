@@ -124,12 +124,22 @@ jobs:
           username: ${{ secrets.DEPLOY_USER }}
           key: ${{ secrets.DEPLOY_SSH_KEY }}
           script_stop: true
+          command_timeout: 30m
           script: |
             set -euo pipefail
             cd "${{ secrets.DEPLOY_PATH }}"
+            # .env is gitignored / untracked after secrets scrub — preserve it across hard reset.
+            ENV_BAK="$(mktemp)"
+            if [ -f flight-search/.env ]; then
+              cp flight-search/.env "$ENV_BAK"
+            fi
             git fetch origin main
             git checkout main
-            git pull --ff-only origin main
+            git reset --hard origin/main
+            if [ -s "$ENV_BAK" ]; then
+              cp "$ENV_BAK" flight-search/.env
+            fi
+            rm -f "$ENV_BAK"
             cd flight-search
             docker compose up -d --build
             docker compose ps

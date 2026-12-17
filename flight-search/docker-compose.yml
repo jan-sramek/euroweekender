@@ -1,3 +1,9 @@
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "50m"
+    max-file: "3"
+
 services:
   # PostgreSQL Database - Shared by all services
   db:
@@ -10,6 +16,7 @@ services:
       POSTGRES_PASSWORD: password
     volumes:
       - ./db-data:/var/lib/postgresql/data
+    logging: *default-logging
     restart: unless-stopped
     healthcheck:
       test: ['CMD-SHELL', 'pg_isready -U postgres -d WeekendFlights']
@@ -35,6 +42,7 @@ services:
     depends_on:
       db:
         condition: service_healthy
+    logging: *default-logging
     restart: unless-stopped
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost/health"]
@@ -57,6 +65,7 @@ services:
     depends_on:
       db:
         condition: service_healthy
+    logging: *default-logging
     restart: unless-stopped
 
   frontend:
@@ -73,6 +82,7 @@ services:
         condition: service_healthy
       umami:
         condition: service_started
+    logging: *default-logging
     restart: unless-stopped
 
   caddy:
@@ -90,6 +100,7 @@ services:
     depends_on:
       - frontend
       - umami
+    logging: *default-logging
     restart: unless-stopped
 
   umami-db:
@@ -100,6 +111,7 @@ services:
       POSTGRES_PASSWORD: ${UMAMI_DB_PASSWORD:-umami}
     volumes:
       - ./umami-db-data:/var/lib/postgresql/data
+    logging: *default-logging
     restart: unless-stopped
     healthcheck:
       test: ['CMD-SHELL', 'pg_isready -U umami -d umami']
@@ -117,6 +129,7 @@ services:
     depends_on:
       umami-db:
         condition: service_healthy
+    logging: *default-logging
     restart: unless-stopped
     healthcheck:
       test: ['CMD-SHELL', 'curl -f http://localhost:3000/api/heartbeat || wget -q -O /dev/null http://localhost:3000/api/heartbeat || exit 1']

@@ -1,4 +1,5 @@
 import type { LocaleCode } from '../config/locales';
+import type { Flight } from '../types/flight';
 
 /** Kiwi.com `lang` / path locale codes (Tequila API supported markets). */
 const KIWI_LANG_BY_LOCALE: Record<LocaleCode, string> = {
@@ -29,6 +30,69 @@ const KIWI_LANG_BY_LOCALE: Record<LocaleCode, string> = {
   is: 'is'
 };
 
+/** Affiliate id embedded in Tequila deep_links for this project. */
+const DEFAULT_KIWI_AFFIL_ID = 'jansramekwf2';
+
+type BookingFlight = Pick<
+  Flight,
+  'flyFrom' | 'flyTo' | 'localDeparture' | 'localReturnDeparture' | 'deepLink'
+>;
+
+function kiwiLang(locale: LocaleCode): string {
+  return KIWI_LANG_BY_LOCALE[locale] ?? 'en';
+}
+
+/** Wall-clock calendar date from Kiwi local_* timestamps (ignore any Z suffix). */
+export function kiwiLocalDate(iso: string | null | undefined): string | null {
+  if (!iso) return null;
+  const match = iso.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  return match ? `${match[1]}-${match[2]}-${match[3]}` : null;
+}
+
+function extractAffilId(deepLink: string | null): string {
+  if (!deepLink) return DEFAULT_KIWI_AFFIL_ID;
+  try {
+    const url = new URL(deepLink);
+    return url.searchParams.get('affilid')?.trim() || DEFAULT_KIWI_AFFIL_ID;
+  } catch {
+    return DEFAULT_KIWI_AFFIL_ID;
+  }
+}
+
+/**
+ * Build a durable Kiwi /deep search URL from airports + dates.
+ * Stored Tequila deep_links embed booking_token (expires in ~30 minutes) and usually omit
+ * departure/return — so crawled offers almost always open broken or wrong-date searches.
+ */
+export function buildKiwiBookingUrl(
+  flight: BookingFlight,
+  locale: LocaleCode,
+  passengers = 1
+): string | null {
+  const from = flight.flyFrom?.trim().toUpperCase();
+  const to = flight.flyTo?.trim().toUpperCase();
+  const departure = kiwiLocalDate(flight.localDeparture);
+  if (!from || !to || !departure) return null;
+
+  const url = new URL('https://www.kiwi.com/deep');
+  url.searchParams.set('from', from);
+  url.searchParams.set('to', to);
+  url.searchParams.set('departure', departure);
+
+  const returnDate = kiwiLocalDate(flight.localReturnDeparture);
+  if (returnDate) {
+    url.searchParams.set('return', returnDate);
+  }
+
+  url.searchParams.set('affilid', extractAffilId(flight.deepLink));
+  url.searchParams.set('lang', kiwiLang(locale));
+  url.searchParams.set('currency', 'EUR');
+  url.searchParams.set('passengers', String(Math.max(1, Math.floor(passengers) || 1)));
+
+  return url.toString();
+}
+
+/** Locale-only tweak for an existing kiwi.com URL (does not strip expired booking_token). */
 export function localizeKiwiDeepLink(deepLink: string | null, locale: LocaleCode): string | null {
   if (!deepLink) return null;
 
@@ -38,13 +102,13 @@ export function localizeKiwiDeepLink(deepLink: string | null, locale: LocaleCode
       return deepLink;
     }
 
-    const kiwiLang = KIWI_LANG_BY_LOCALE[locale] ?? 'en';
-    url.searchParams.set('lang', kiwiLang);
+    const lang = kiwiLang(locale);
+    url.searchParams.set('lang', lang);
 
     const pathLocalePattern =
       /^\/(en|de|fr|es|it|pl|nl|ro|tr|pt|cz|cs|hu|el|sv|ua|uk|ru|bg|da|fi|sk|no|lt|ee|is|gb|us)(\/|$)/i;
     if (pathLocalePattern.test(url.pathname)) {
-      url.pathname = url.pathname.replace(pathLocalePattern, `/${kiwiLang}$2`);
+      url.pathname = url.pathname.replace(pathLocalePattern, `/${lang}$2`);
     }
 
     return url.toString();

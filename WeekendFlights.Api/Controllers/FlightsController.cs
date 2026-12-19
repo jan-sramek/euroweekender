@@ -59,11 +59,12 @@ public class FlightsController(
         [FromQuery] int passengers = 1,
         CancellationToken cancellationToken = default)
     {
-        var url = await bookingLinkService.ResolveAsync(id, locale, passengers, cancellationToken);
-        if (string.IsNullOrWhiteSpace(url))
+        var result = await bookingLinkService.ResolveAsync(id, locale, passengers, cancellationToken);
+        if (result is null || string.IsNullOrWhiteSpace(result.Url))
             return NotFound();
 
-        return Redirect(url);
+        Response.Headers["X-Booking-Target"] = result.ItineraryMatch ? "itinerary" : "search-fallback";
+        return Redirect(result.Url);
     }
 
     private static FlightSearchDto ToDto(FlightListItem f) => new(

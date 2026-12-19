@@ -35,8 +35,22 @@ public class FlightBookingMatcherTests
     {
         var stored = Flight("abc", 40, 21, 20);
         var other = Flight("zzz", 40, 8, 0);
+        other.LocalDeparture = new DateTime(2027, 3, 20, 8, 0, 0);
+        other.LocalReturnDeparture = new DateTime(2027, 3, 22, 5, 45, 0);
 
         Assert.Null(FlightBookingMatcher.FindMatch(stored, [other], adults: 1));
+    }
+
+    [Fact]
+    public void FindMatch_FallsBackToSameDayFlight_WhenTimesShift()
+    {
+        var stored = Flight("abc", 40, 21, 20);
+        var shifted = Flight("zzz", 42, 21, 35);
+        shifted.DeepLink = "https://www.kiwi.com/deep?booking_token=fresh";
+
+        var match = FlightBookingMatcher.FindMatch(stored, [shifted], adults: 1);
+
+        Assert.Same(shifted, match);
     }
 
     private static Flight Flight(string kiwiId, double price, int hour, int minute) => new()
@@ -48,6 +62,7 @@ public class FlightBookingMatcherTests
         LocalReturnDeparture = new DateTime(2027, 3, 21, 5, 45, 0),
         Price = price,
         FareAdults = (decimal)price,
+        DeepLink = "https://www.kiwi.com/deep?booking_token=test",
         CountryFrom = "Czechia",
         CountryTo = "North Macedonia",
         CityFrom = "Prague",

@@ -11,6 +11,7 @@ public static class ApplicationServiceCollectionExtensions
     {
         services.AddScoped<IHubScoreService, HubScoreService>();
         services.AddScoped<IDayTripLiveSearchService, DayTripLiveSearchService>();
+        services.AddScoped<IFlightBookingLinkService, FlightBookingLinkService>();
         return services;
     }
 

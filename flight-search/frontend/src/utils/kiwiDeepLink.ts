@@ -59,10 +59,22 @@ function extractAffilId(deepLink: string | null): string {
   }
 }
 
+/** Click-time redirect: API re-searches Kiwi and opens the specific itinerary booking page. */
+export function buildKiwiBookingPath(
+  flightId: number,
+  locale: LocaleCode,
+  passengers = 1
+): string {
+  const params = new URLSearchParams({
+    locale,
+    passengers: String(Math.max(1, Math.floor(passengers) || 1))
+  });
+  return `/api/flights/${flightId}/booking?${params.toString()}`;
+}
+
 /**
- * Build a durable Kiwi /deep search URL from airports + dates.
- * Stored Tequila deep_links embed booking_token (expires in ~30 minutes) and usually omit
- * departure/return — so crawled offers almost always open broken or wrong-date searches.
+ * Fallback Kiwi /deep search URL from airports + dates.
+ * Used only when a live itinerary refresh cannot find the flight.
  */
 export function buildKiwiBookingUrl(
   flight: BookingFlight,

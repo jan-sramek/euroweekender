@@ -25,6 +25,12 @@ public static class KiwiSearchUrlBuilder
             $"limit={parameters.Limit}"
         };
 
+        if (!string.IsNullOrWhiteSpace(parameters.To))
+            query.Add($"fly_to={Uri.EscapeDataString(parameters.To)}");
+
+        if (!string.IsNullOrWhiteSpace(parameters.Locale))
+            query.Add($"locale={Uri.EscapeDataString(parameters.Locale)}");
+
         if (parameters.PriceFrom > 0)
             query.Add($"price_from={(int)decimal.Floor(parameters.PriceFrom)}");
 

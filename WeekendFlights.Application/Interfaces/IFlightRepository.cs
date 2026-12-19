@@ -7,6 +7,8 @@ public interface IFlightRepository
 {
     Task UpsertFlightsAsync(List<Flight> flights);
     Task<int> DeleteOldFlightsAsync(DateTime cutoffUtc, CancellationToken cancellationToken = default);
+    Task<Flight?> GetByIdAsync(int id, CancellationToken cancellationToken = default);
+    Task UpdateDeepLinkAsync(int id, string deepLink, CancellationToken cancellationToken = default);
 
     Task<(IReadOnlyList<FlightListItem> Flights, int TotalCount)> GetFlightsAsync(
         string? cityCodeFrom,

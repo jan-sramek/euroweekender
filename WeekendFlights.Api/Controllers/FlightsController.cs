@@ -2,12 +2,15 @@ using Microsoft.AspNetCore.Mvc;
 using WeekendFlights.Api.Contracts;
 using WeekendFlights.Application.Interfaces;
 using WeekendFlights.Application.Models;
+using WeekendFlights.Application.Services;
 
 namespace WeekendFlights.Api.Controllers;
 
 [ApiController]
 [Route("api/flights")]
-public class FlightsController(IFlightRepository flightRepository) : ControllerBase
+public class FlightsController(
+    IFlightRepository flightRepository,
+    IFlightBookingLinkService bookingLinkService) : ControllerBase
 {
     [HttpGet]
     [ProducesResponseType(typeof(PagedFlightsDto), StatusCodes.Status200OK)]
@@ -43,6 +46,24 @@ public class FlightsController(IFlightRepository flightRepository) : ControllerB
 
         var dtos = items.Select(ToDto).ToList();
         return Ok(new PagedFlightsDto(dtos, total, page, pageSize));
+    }
+
+    /// <summary>
+    /// Re-search Kiwi for this stored itinerary and redirect to the live booking page.
+    /// Stored deep links expire; this issues a fresh booking_token at click time.
+    /// </summary>
+    [HttpGet("{id:int}/booking")]
+    public async Task<IActionResult> BookingAsync(
+        int id,
+        [FromQuery] string? locale = "en",
+        [FromQuery] int passengers = 1,
+        CancellationToken cancellationToken = default)
+    {
+        var url = await bookingLinkService.ResolveAsync(id, locale, passengers, cancellationToken);
+        if (string.IsNullOrWhiteSpace(url))
+            return NotFound();
+
+        return Redirect(url);
     }
 
     private static FlightSearchDto ToDto(FlightListItem f) => new(

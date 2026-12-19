@@ -15,7 +15,7 @@ import { getCityNameByCode } from '../utils/cityDisplayName';
 import { weekendComparePath } from '../data/seoPopularRoutes';
 import { withQuery, withWeekendCalendarHash } from '../utils/citySlug';
 import { trackGoogleAdsBookingClick } from '../utils/googleAds';
-import { buildKiwiBookingUrl } from '../utils/kiwiDeepLink';
+import { buildKiwiBookingPath } from '../utils/kiwiDeepLink';
 import { CountryFlag } from './CountryFlag';
 import './FlightCard.css';
 
@@ -223,7 +223,7 @@ export function FlightCard({
   const location = useLocation();
   const cityFrom = getCityNameByCode(citiesByCode, flight.cityCodeFrom, locale, flight.cityFrom);
   const cityTo = getCityNameByCode(citiesByCode, flight.cityCodeTo, locale, flight.cityTo);
-  const bookingUrl = buildKiwiBookingUrl(flight, locale, passengerCount);
+  const bookingUrl = buildKiwiBookingPath(flight.id, locale, passengerCount);
   const outbound = getOutboundLeg(flight, cityFrom, cityTo);
   const returnLeg = getReturnLeg(flight, cityFrom, cityTo);
   const tripDays = flight.nightsInDest + 1;

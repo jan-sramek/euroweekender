@@ -56,6 +56,18 @@ public class FlightRepository(
             .ExecuteDeleteAsync(cancellationToken);
     }
 
+    public Task<Flight?> GetByIdAsync(int id, CancellationToken cancellationToken = default) =>
+        db.Flights.AsNoTracking().FirstOrDefaultAsync(f => f.Id == id, cancellationToken);
+
+    public async Task UpdateDeepLinkAsync(int id, string deepLink, CancellationToken cancellationToken = default)
+    {
+        await db.Flights
+            .Where(f => f.Id == id)
+            .ExecuteUpdateAsync(
+                setters => setters.SetProperty(f => f.DeepLink, deepLink),
+                cancellationToken);
+    }
+
     public async Task<(IReadOnlyList<FlightListItem> Flights, int TotalCount)> GetFlightsAsync(
         string? cityCodeFrom,
         string? cityCodeTo,

@@ -3,8 +3,12 @@ namespace WeekendFlights.Application.Models;
 public sealed record FlightSearchParameters
 {
     public required string From { get; init; }
+    /// <summary>Optional destination IATA. Omit to search anywhere from <see cref="From"/>.</summary>
+    public string? To { get; init; }
     public required DateTime DateFrom { get; init; }
     public required DateTime DateTo { get; init; }
+    /// <summary>Kiwi market/language for result deep links (e.g. en, cz, de).</summary>
+    public string? Locale { get; init; }
     public DateTime ReturnFrom { get; init; }
     public DateTime ReturnTo { get; init; }
     public int NightsInDstFrom { get; init; }

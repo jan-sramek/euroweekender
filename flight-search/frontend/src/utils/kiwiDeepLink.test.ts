@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { buildKiwiBookingUrl, kiwiLocalDate, localizeKiwiDeepLink } from './kiwiDeepLink';
+import {
+  buildKiwiBookingPath,
+  buildKiwiBookingUrl,
+  kiwiLocalDate,
+  localizeKiwiDeepLink
+} from './kiwiDeepLink';
 import type { Flight } from '../types/flight';
 
 function flight(partial: Partial<Flight> = {}): Flight {
@@ -40,6 +45,14 @@ describe('kiwiLocalDate', () => {
     expect(kiwiLocalDate(null)).toBeNull();
     expect(kiwiLocalDate(undefined)).toBeNull();
     expect(kiwiLocalDate('')).toBeNull();
+  });
+});
+
+describe('buildKiwiBookingPath', () => {
+  it('points Book at the live booking redirect', () => {
+    expect(buildKiwiBookingPath(42, 'cs', 2)).toBe(
+      '/api/flights/42/booking?locale=cs&passengers=2'
+    );
   });
 });
 

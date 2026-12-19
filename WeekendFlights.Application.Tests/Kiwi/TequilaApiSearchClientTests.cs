@@ -80,4 +80,24 @@ public class TequilaApiSearchClientTests
         Assert.Contains("price_to=120", url);
         Assert.Contains("limit=400", url);
     }
+
+    [Fact]
+    public void BuildSearchUrl_IncludesDestinationAndLocale_WhenProvided()
+    {
+        var parameters = new FlightSearchParameters
+        {
+            From = "PRG",
+            To = "SKP",
+            DateFrom = new DateTime(2027, 3, 19),
+            DateTo = new DateTime(2027, 3, 19),
+            ReturnFrom = new DateTime(2027, 3, 21),
+            ReturnTo = new DateTime(2027, 3, 21),
+            Locale = "cz"
+        };
+
+        var url = KiwiSearchUrlBuilder.BuildSearchUrl(parameters);
+
+        Assert.Contains("fly_to=SKP", url);
+        Assert.Contains("locale=cz", url);
+    }
 }
